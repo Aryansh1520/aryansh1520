@@ -77,10 +77,8 @@
 
 <div align="center">
 
-<a href="https://github.com/Aryansh1520/CrazyMachinesGG_Decomp"><img height="130" alt="CrazyMachinesGG_Decomp" src="https://github-readme-stats.vercel.app/api/pin/?username=Aryansh1520&repo=CrazyMachinesGG_Decomp&theme=tokyonight&hide_border=true" /></a>
 <a href="https://github.com/Aryansh1520/sarvagya"><img height="130" alt="sarvagya" src="https://github-readme-stats.vercel.app/api/pin/?username=Aryansh1520&repo=sarvagya&theme=tokyonight&hide_border=true" /></a>
 <a href="https://github.com/Aryansh1520/DealFlow-360"><img height="130" alt="DealFlow-360" src="https://github-readme-stats.vercel.app/api/pin/?username=Aryansh1520&repo=DealFlow-360&theme=tokyonight&hide_border=true" /></a>
-<a href="https://github.com/Aryansh1520/Docstagram"><img height="130" alt="Docstagram" src="https://github-readme-stats.vercel.app/api/pin/?username=Aryansh1520&repo=Docstagram&theme=tokyonight&hide_border=true" /></a>
 
 </div>
 
