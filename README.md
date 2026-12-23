@@ -73,6 +73,42 @@
 
 ---
 
+## 📌 Featured Work
+
+<div align="center">
+
+<a href="https://github.com/Aryansh1520/CrazyMachinesGG_Decomp"><img height="130" alt="CrazyMachinesGG_Decomp" src="https://github-readme-stats.vercel.app/api/pin/?username=Aryansh1520&repo=CrazyMachinesGG_Decomp&theme=tokyonight&hide_border=true" /></a>
+<a href="https://github.com/Aryansh1520/sarvagya"><img height="130" alt="sarvagya" src="https://github-readme-stats.vercel.app/api/pin/?username=Aryansh1520&repo=sarvagya&theme=tokyonight&hide_border=true" /></a>
+<a href="https://github.com/Aryansh1520/DealFlow-360"><img height="130" alt="DealFlow-360" src="https://github-readme-stats.vercel.app/api/pin/?username=Aryansh1520&repo=DealFlow-360&theme=tokyonight&hide_border=true" /></a>
+<a href="https://github.com/Aryansh1520/Docstagram"><img height="130" alt="Docstagram" src="https://github-readme-stats.vercel.app/api/pin/?username=Aryansh1520&repo=Docstagram&theme=tokyonight&hide_border=true" /></a>
+
+</div>
+
+---
+
+## ⚙️ How I Work
+
+```mermaid
+flowchart LR
+    A[🧱 Something is broken] --> B[🔍 Take it apart]
+    B --> C{Understand it?}
+    C -- No --> B
+    C -- Yes --> D[🧰 Pick the right language]
+    D --> E[🚀 Ship it]
+    E --> F[🤔 Find a new thing to break]
+    F --> A
+```
+
+---
+
+## 📈 Profile Snapshot
+
+<div align="center">
+<img width="100%" alt="profile summary" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Aryansh1520&theme=tokyo_night" />
+</div>
+
+---
+
 ## 🛠️ Tech Stack
 
 <div align="center">
