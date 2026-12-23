@@ -78,7 +78,6 @@
 <div align="center">
 
 <a href="https://github.com/Aryansh1520/sarvagya"><img height="130" alt="sarvagya" src="https://github-readme-stats.vercel.app/api/pin/?username=Aryansh1520&repo=sarvagya&theme=tokyonight&hide_border=true" /></a>
-<a href="https://github.com/Aryansh1520/aantrik-sanket-backend"><img height="130" alt="aantrik-sanket-backend" src="https://github-readme-stats.vercel.app/api/pin/?username=Aryansh1520&repo=aantrik-sanket-backend&theme=tokyonight&hide_border=true" /></a>
 
 </div>
 
