@@ -24,6 +24,7 @@
 
 - 🔭 **Currently:** reverse engineering the internals of PS5 emulation
 - 🧩 **Hobby:** figuring out how something works by breaking it on purpose
+- 🌐 **Language agnostic:** I pick the language after I understand the problem, not before
 - 🛠️ **Contributions:** merged pull requests across PS5 emulation and reverse engineering projects
 - 📫 **Reach me:** [aryan152015@gmail.com](mailto:aryan152015@gmail.com)
 - 📄 **Experience:** ¯\\_(ツ)_/¯ *(ask me, I'll tell you a story)*
