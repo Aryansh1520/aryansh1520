@@ -16,7 +16,7 @@
 <p align="left">
 <a href="https://twitter.com/aryansh20045869" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="aryansh20045869" height="30" width="40" /></a>
 <a href="https://linkedin.com/in/aryan-sharma-81b621160" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="aryan-sharma-81b621160" height="30" width="40" /></a>
-<a href="https://fb.com/aryan sharma" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="aryan sharma" height="30" width="40" /></a>
+<a href="https://www.facebook.com/aryan152015" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="aryan152015" height="30" width="40" /></a>
 </p>
 
 [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/aryansh1520) 
