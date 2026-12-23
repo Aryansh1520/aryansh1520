@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:0f0c29,50:302b63,100:24243e&height=230&section=header&text=Aryan%20Sharma&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Reverse%20engineer%20%7C%20Full-stack%20tinkerer%20%7C%20Professional%20overthinker&descAlignY=60&descSize=20" alt="header" width="100%" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF9C&center=true&vCenter=true&width=760&lines=Hi+%F0%9F%91%8B+I'm+Aryan.;I+take+broken+things+apart+and+put+them+back+together.;Currently+reverse+engineering+PS5+emulation+%F0%9F%95%B9%EF%B8%8F;Currently+learning+Java+%E2%98%95;Ask+me+about+Python%2C+SQL%2C+Java%2C+JavaScript%2C+PL%2FSQL+%26+Postgres." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF9C&center=true&vCenter=true&width=760&lines=Hi+%F0%9F%91%8B+I'm+Aryan.;I+take+broken+things+apart+and+put+them+back+together.;Currently+reverse+engineering+PS5+emulation+%F0%9F%95%B9%EF%B8%8F;Ask+me+about+Python%2C+SQL%2C+Java%2C+JavaScript%2C+PL%2FSQL+%26+Postgres." alt="Typing SVG" />
 </a>
 
 <p>
@@ -23,7 +23,6 @@
 <td width="55%">
 
 - 🔭 **Currently:** reverse engineering the internals of PS5 emulation
-- 🌱 **Currently learning:** Java (yes, again, but this time I mean it)
 - 🧩 **Hobby:** figuring out how something works by breaking it on purpose
 - 🛠️ **Contributions:** merged pull requests across PS5 emulation and reverse engineering projects
 - 📫 **Reach me:** [aryan152015@gmail.com](mailto:aryan152015@gmail.com)
