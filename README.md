@@ -83,6 +83,21 @@
 
 ---
 
+## 🤝 Open Source Contributions
+
+<div align="center">
+
+<a href="https://github.com/boykopovar/AnyPS5"><img height="130" alt="AnyPS5" src="https://github-readme-stats.vercel.app/api/pin/?username=boykopovar&repo=AnyPS5&theme=tokyonight&hide_border=true" /></a>
+
+<br/>
+
+**Merged pull requests to AnyPS5:** kernel, libc, pad, audio and GPU fixes  
+<a href="https://github.com/search?q=author%3AAryansh1520+is%3Amerged+repo%3Aboykopovar%2FAnyPS5&type=pullrequests"><img src="https://img.shields.io/badge/view%20merged%20PRs-AnyPS5-success?style=flat-square&logo=github" alt="merged PRs" /></a>
+
+</div>
+
+---
+
 ## ⚙️ How I Work
 
 ```mermaid
