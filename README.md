@@ -53,19 +53,17 @@
 
 <table>
 <tr>
-<td align="center" width="100%">
+<td align="center" width="33%">
   <h3>🕹️ PS5 Emulation</h3>
   <p>Contributing to open-source PS5 emulation and compatibility work: kernel, libc, pad, audio and GPU bits.</p>
   <img src="https://img.shields.io/badge/focus-PS5%20emulation-critical?style=flat-square" alt="focus" />
 </td>
-</tr>
-<tr>
-<td align="center" width="50%">
+<td align="center" width="33%">
   <h3>🤝 Open To</h3>
   <p>Reverse engineering collabs, emulator work, and anyone who wants to argue about calling conventions.</p>
   <img src="https://img.shields.io/badge/collabs-welcome-success?style=flat-square" alt="collabs" />
 </td>
-<td align="center" width="50%">
+<td align="center" width="33%">
   <h3>🧪 Side Projects</h3>
   <p>Full-stack apps, backends, RAG experiments and whatever my friends talk me into building.</p>
   <img src="https://img.shields.io/badge/mode-build%20first%2C%20refactor%20later-orange?style=flat-square" alt="mode" />
