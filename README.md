@@ -78,7 +78,7 @@
 <div align="center">
 
 <a href="https://github.com/Aryansh1520/sarvagya"><img height="130" alt="sarvagya" src="https://github-readme-stats.vercel.app/api/pin/?username=Aryansh1520&repo=sarvagya&theme=tokyonight&hide_border=true" /></a>
-<a href="https://github.com/Aryansh1520/DealFlow-360"><img height="130" alt="DealFlow-360" src="https://github-readme-stats.vercel.app/api/pin/?username=Aryansh1520&repo=DealFlow-360&theme=tokyonight&hide_border=true" /></a>
+<a href="https://github.com/Aryansh1520/aantrik-sanket-backend"><img height="130" alt="aantrik-sanket-backend" src="https://github-readme-stats.vercel.app/api/pin/?username=Aryansh1520&repo=aantrik-sanket-backend&theme=tokyonight&hide_border=true" /></a>
 
 </div>
 
@@ -87,14 +87,13 @@
 ## ⚙️ How I Work
 
 ```mermaid
-flowchart LR
+flowchart TD
     A[🧱 Something is broken] --> B[🔍 Take it apart]
     B --> C{Understand it?}
     C -- No --> B
     C -- Yes --> D[🧰 Pick the right language]
     D --> E[🚀 Ship it]
-    E --> F[🤔 Find a new thing to break]
-    F --> A
+    E --> A
 ```
 
 ---
